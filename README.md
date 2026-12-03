@@ -21,14 +21,14 @@
   We also build <b>Debuga</b>, a family of applied AI products. None of them is open for purchase yet.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · business phone system with an AI voice attendant that identifies who is calling and routes the call<br />
-<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> extensions, internal calls and the AI attendant · <b><a href="https://github.com/SperryTecnologia/debuga-voz-releases">Coming soon →</a></b>
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/products-panel-compact-en.svg" />
+    <img src="assets/products-panel-en.svg" alt="Debuga Voz: business phone system with an AI voice attendant that identifies who is calling and routes the call. Proven in pilot: extensions and AI attendant. Coming soon. Debuga Rede: AI to diagnose failures and support infrastructure operations. In development. Agente Debuga: agentic AI to plan, execute and verify engineering and security tasks. In development." width="100%" />
+  </picture>
+</p>
 
-<img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · AI to diagnose failures and support infrastructure operations<br />
-<img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> early stage, cannot be used yet
-
-<img src="assets/brand/dot-agente.svg" width="11" height="11" alt="" /> **[Agente Debuga](https://debuga.ai/agente)** · agentic AI to plan, execute and verify engineering tasks<br />
-<img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> technical foundation, no finished feature yet
+<p align="center"><a href="https://github.com/SperryTecnologia/debuga-voz-releases"><b>Debuga Voz</b></a> · <a href="https://debuga.ai/rede"><b>Debuga Rede</b></a> · <a href="https://debuga.ai/agente"><b>Agente Debuga</b></a></p>
 
 <p align="center">
   <sub>Status per feature, architecture and roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem">debuga-ecosystem</a> · Security reports: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.md">SECURITY.md</a> · Sales: <a href="https://www.sperrytecnologia.com.br/diagnostico">contact form</a></sub>

@@ -21,14 +21,14 @@
   Também construímos o <b>Debuga</b>, uma família de produtos de IA aplicada. Nenhum está aberto para contratação.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · central telefônica com atendente por voz com IA, que identifica quem liga e direciona a ligação<br />
-<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> ramais, chamadas internas e a atendente com IA · <b><a href="https://github.com/SperryTecnologia/debuga-voz-releases/blob/main/README.pt-BR.md">Em breve →</a></b>
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/products-panel-compact-pt.svg" />
+    <img src="assets/products-panel-pt.svg" alt="Debuga Voz: central telefônica com atendente por voz com IA que identifica quem liga e direciona a ligação. Comprovado em piloto: ramais e atendente com IA. Em breve. Debuga Rede: IA para diagnosticar falhas e apoiar a operação da infraestrutura. Em desenvolvimento. Agente Debuga: IA agêntica para planejar, executar e verificar tarefas de engenharia e segurança. Em desenvolvimento." width="100%" />
+  </picture>
+</p>
 
-<img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · IA para diagnosticar falhas e apoiar a operação da infraestrutura<br />
-<img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> fase inicial, ainda não pode ser usado
-
-<img src="assets/brand/dot-agente.svg" width="11" height="11" alt="" /> **[Agente Debuga](https://debuga.ai/agente)** · IA agêntica para planejar, executar e verificar tarefas de engenharia<br />
-<img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> fundação técnica, nenhuma funcionalidade concluída
+<p align="center"><a href="https://github.com/SperryTecnologia/debuga-voz-releases/blob/main/README.pt-BR.md"><b>Debuga Voz</b></a> · <a href="https://debuga.ai/rede"><b>Debuga Rede</b></a> · <a href="https://debuga.ai/agente"><b>Agente Debuga</b></a></p>
 
 <p align="center">
   <sub>Estado por recurso, arquitetura e roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/README.pt-BR.md">debuga-ecosystem</a> · Relato de segurança: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.pt-BR.md">SECURITY.pt-BR.md</a> · Comercial: <a href="https://www.sperrytecnologia.com.br/diagnostico">formulário de contato</a></sub>
