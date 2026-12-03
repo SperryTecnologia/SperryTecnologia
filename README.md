@@ -21,8 +21,8 @@
   We also build <b>Debuga</b>, a family of applied AI products. None of them is open for purchase yet.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · business phone system based on Asterisk, with optional AI call answering<br />
-<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> extensions, internal calls and two-way audio; AI call answering, where the AI voice attendant identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.
+<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · business phone system with an AI voice attendant that identifies who is calling and routes the call<br />
+<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> extensions, internal calls and the AI attendant · <b><a href="https://github.com/SperryTecnologia/debuga-voz-releases">Coming soon →</a></b>
 
 <img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · AI to diagnose failures and support infrastructure operations<br />
 <img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> early stage, cannot be used yet
@@ -31,5 +31,5 @@
 <img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> technical foundation, no finished feature yet
 
 <p align="center">
-  <sub>Status per feature, architecture and roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem">debuga-ecosystem</a> · Security reports: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.md">SECURITY.md</a> · Sales: <a href="https://wa.me/555137374357">WhatsApp</a> · +55 51 3737-4357</sub>
+  <sub>Status per feature, architecture and roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem">debuga-ecosystem</a> · Security reports: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.md">SECURITY.md</a> · Sales: <a href="https://www.sperrytecnologia.com.br/diagnostico">contact form</a></sub>
 </p>

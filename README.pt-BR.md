@@ -21,8 +21,8 @@
   Também construímos o <b>Debuga</b>, uma família de produtos de IA aplicada. Nenhum está aberto para contratação.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · central telefônica empresarial baseada em Asterisk, com atendimento por IA opcional<br />
-<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> ramais, chamadas internas e áudio nos dois sentidos; atendimento com IA, em que a atendente por voz identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Ainda não está à venda.
+<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · central telefônica com atendente por voz com IA, que identifica quem liga e direciona a ligação<br />
+<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> ramais, chamadas internas e a atendente com IA · <b><a href="https://github.com/SperryTecnologia/debuga-voz-releases/blob/main/README.pt-BR.md">Em breve →</a></b>
 
 <img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · IA para diagnosticar falhas e apoiar a operação da infraestrutura<br />
 <img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> fase inicial, ainda não pode ser usado
@@ -31,5 +31,5 @@
 <img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> fundação técnica, nenhuma funcionalidade concluída
 
 <p align="center">
-  <sub>Estado por recurso, arquitetura e roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/README.pt-BR.md">debuga-ecosystem</a> · Relato de segurança: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.pt-BR.md">SECURITY.pt-BR.md</a> · Comercial: <a href="https://wa.me/555137374357">WhatsApp</a> · +55 51 3737-4357</sub>
+  <sub>Estado por recurso, arquitetura e roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/README.pt-BR.md">debuga-ecosystem</a> · Relato de segurança: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.pt-BR.md">SECURITY.pt-BR.md</a> · Comercial: <a href="https://www.sperrytecnologia.com.br/diagnostico">formulário de contato</a></sub>
 </p>
