@@ -21,8 +21,8 @@
   We also build <b>Debuga</b>, a family of applied AI products. None of them is open for purchase yet.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · business phone system on Asterisk, with optional AI call answering<br />
-<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> extensions, internal calls and two-way audio · <img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> AI call answering
+<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · business phone system based on Asterisk, with optional AI call answering<br />
+<img src="assets/status/proven-en.svg" height="22" align="absmiddle" alt="Proven in pilot:" /> extensions, internal calls and two-way audio; AI call answering, where the AI voice attendant identifies who is calling (company, office or person) and routes the call to the right extension. Not for sale yet.
 
 <img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · AI to diagnose failures and support infrastructure operations<br />
 <img src="assets/status/development-en.svg" height="22" align="absmiddle" alt="In development:" /> early stage, cannot be used yet

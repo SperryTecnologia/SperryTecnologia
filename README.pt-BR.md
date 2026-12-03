@@ -21,8 +21,8 @@
   Também construímos o <b>Debuga</b>, uma família de produtos de IA aplicada. Nenhum está aberto para contratação.
 </p>
 
-<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · central telefônica empresarial sobre Asterisk, com atendimento por IA opcional<br />
-<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> ramais, chamadas internas e áudio nos dois sentidos · <img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> atendimento com IA
+<img src="assets/brand/dot-voz.svg" width="11" height="11" alt="" /> **[Debuga Voz](https://voz.debuga.ai)** · central telefônica empresarial baseada em Asterisk, com atendimento por IA opcional<br />
+<img src="assets/status/proven-pt.svg" height="22" align="absmiddle" alt="Comprovado em piloto:" /> ramais, chamadas internas e áudio nos dois sentidos; atendimento com IA, em que a atendente por voz identifica quem liga (empresa, escritório ou pessoa) e direciona a ligação para o ramal certo. Ainda não está à venda.
 
 <img src="assets/brand/dot-rede.svg" width="11" height="11" alt="" /> **[Debuga Rede](https://debuga.ai/rede)** · IA para diagnosticar falhas e apoiar a operação da infraestrutura<br />
 <img src="assets/status/development-pt.svg" height="22" align="absmiddle" alt="Em desenvolvimento:" /> fase inicial, ainda não pode ser usado
