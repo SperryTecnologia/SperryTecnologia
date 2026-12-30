@@ -18,17 +18,17 @@
 
 <p align="center">
   Sperry Tecnologia designs, secures and monitors critical infrastructure from Porto Alegre, Brazil.<br />
-  We also build <b>Debuga</b>, a family of applied AI products. None of them is open for purchase yet.
+  We also build <b>Debuga</b>, a family of applied AI products. <b>Debuga Voz is live</b>; the others are in development.
 </p>
 
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/products-panel-compact-en.svg" />
-    <img src="assets/products-panel-en.svg" alt="Debuga Voz: business phone system with an AI voice attendant that identifies who is calling and routes the call. Proven in pilot: extensions and AI attendant. Coming soon. Debuga Rede: AI to diagnose failures and support infrastructure operations. In development. Agente Debuga: agentic AI to plan, execute and verify engineering and security tasks. In development." width="100%" />
+    <img src="assets/products-panel-en.svg" alt="Debuga Voz: landline number with an AI assistant that answers calls and WhatsApp, takes messages and hands off calls. Available now at voz.debuga.ai. Debuga Rede: AI to diagnose failures and support infrastructure operations. In development. Agente Debuga: agentic AI to plan, execute and verify engineering and security tasks. In development." width="100%" />
   </picture>
 </p>
 
-<p align="center"><a href="https://github.com/SperryTecnologia/debuga-voz-releases"><b>Debuga Voz</b></a> · <a href="https://debuga.ai/rede"><b>Debuga Rede</b></a> · <a href="https://debuga.ai/agente"><b>Agente Debuga</b></a></p>
+<p align="center"><a href="https://github.com/SperryTecnologia/debuga-voz-vitrine/blob/main/README.en.md"><b>Debuga Voz</b></a> · <a href="https://debuga.ai/rede"><b>Debuga Rede</b></a> · <a href="https://debuga.ai/agente"><b>Agente Debuga</b></a></p>
 
 <p align="center">
   <sub>Status per feature, architecture and roadmap: <a href="https://github.com/SperryTecnologia/debuga-ecosystem">debuga-ecosystem</a> · Security reports: <a href="https://github.com/SperryTecnologia/debuga-ecosystem/blob/main/SECURITY.md">SECURITY.md</a> · Sales: <a href="https://www.sperrytecnologia.com.br/diagnostico">contact form</a></sub>
